@@ -1,5 +1,7 @@
 # 🚀 CareerAI — AI-Powered Career Enhancement System
 
+**[Live demo](https://careerai-sv.vercel.app)**
+
 [![MERN Stack](https://img.shields.io/badge/Stack-MERN-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![Gemini AI](https://img.shields.io/badge/AI-Google%20Gemini%201.5%20Flash-orange?style=for-the-badge&logo=google)](https://aistudio.google.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
